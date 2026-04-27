@@ -1,5 +1,7 @@
 # SENTINEL IDS - Intrusion Detection System Dashboard
 
+**Live Demo:** https://sentinel-ids.vercel.app/
+
 A real-time network intrusion detection system dashboard built with React. Monitor network traffic, analyze threats, manage alerts, and visualize security data through an interactive interface.
 
 ## Features
